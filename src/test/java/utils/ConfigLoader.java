@@ -53,4 +53,8 @@ public class ConfigLoader {
     public static String getBaseUri2() {
         return getProperty("base.uri2");
     }
+
+    public static String getBaseUri3() {
+        return getProperty("base.uri3");
+    }
 }

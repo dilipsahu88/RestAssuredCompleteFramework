@@ -10,7 +10,7 @@ import java.util.List;
 
 import static io.restassured.RestAssured.given;
 
-public class AutomateHeader {
+public class AutomateItemHeader {
 
     @Test
     public void multiple_headers(){
